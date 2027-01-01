@@ -1,0 +1,11 @@
+torch
+transformers
+datasets
+accelerate
+peft
+optuna
+scikit-learn
+iterative-stratification
+sentencepiece
+pandas
+pyyaml
